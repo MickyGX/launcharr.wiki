@@ -6,31 +6,31 @@ Use this wiki as the operational source of truth for setup, roles, and rollout.
 
 ## Preview
 
-![Launcharr logo](../media/launcharr-logo.png)
+![Launcharr logo](media/launcharr-logo.png)
 
 ### Login
 
-![Login preview](../media/login-preview.png)
+![Login preview](media/login-preview.png)
 
 ### Dashboard
 
-![Dashboard preview](../media/dashboard-preview.png)
+![Dashboard preview](media/dashboard-preview.png)
 
 ### App Overview
 
-![App overview preview](../media/app-overview-preview.png)
+![App overview preview](media/app-overview-preview.png)
 
 ### Settings
 
-![Settings preview](../media/settings-preview.png)
+![Settings preview](media/settings-preview.png)
 
 ### Mobile
 
-![Mobile preview](../media/mobile-preview.png)
+![Mobile preview](media/mobile-preview.png)
 
 ### Launch Flow (GIF)
 
-![Launch flow demo](../media/launch-flow.gif)
+![Launch flow demo](media/launch-flow.gif)
 
 ## Start Here
 
