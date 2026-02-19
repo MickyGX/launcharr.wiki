@@ -1,5 +1,3 @@
-# Integrations
-
 ## Built-in App Catalog
 
 | App | Icon | ID | Category | Default URL | Overview Modules Available |
